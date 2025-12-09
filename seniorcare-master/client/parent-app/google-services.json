@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "556169574086",
+    "project_id": "senior-7ce94",
+    "storage_bucket": "senior-7ce94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556169574086:android:73c246a758f2f9fe5a49c7",
+        "android_client_info": {
+          "package_name": "com.seniorcare.paren"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWBCK2T6LoJ9ZxlWanW_owUKHmxCORFzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556169574086:android:1f5cb2fe9955b9655a49c7",
+        "android_client_info": {
+          "package_name": "com.seniorcare.parent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWBCK2T6LoJ9ZxlWanW_owUKHmxCORFzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

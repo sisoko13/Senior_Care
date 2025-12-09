@@ -1,0 +1,51 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // 인증 확인 헬퍼 함수
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // 사용자 컬렉션
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated();
+    }
+
+    // 연결 요청 컬렉션
+    match /connections/{connectionId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // 복약 정보 컬렉션
+    match /medications/{medicationId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // 복약 기록 컬렉션
+    match /medication_records/{recordId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // 위치 정보 컬렉션
+    match /locations/{locationId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // 안전구역 컬렉션 (추가)
+    match /safe_zones/{zoneId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // 알림 컬렉션
+    match /alerts/{alertId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // SOS 기록 컬렉션
+    match /sos_records/{sosId} {
+      allow read, write: if isAuthenticated();
+    }
+  }
+}

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 인터넷 권한 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- 위치 권한 -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+
+    <!-- 센서 권한 -->
+    <uses-permission android:name="android.permission.BODY_SENSORS" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <!-- SMS 권한 (스미싱 감지) -->
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.READ_SMS" />
+
+    <!-- 오디오 권한 (긴급 녹음) -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- 알림 권한 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- 백그라운드 서비스 권한 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_HEALTH" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- 배터리 최적화 예외 요청 -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- 전화 상태 (긴급 호출) -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <application
+        android:name=".SeniorCareApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SeniorCare">
+
+        <!-- 메인 액티비티 -->
+        <activity
+            android:name=".ui.activity.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 로그인 액티비티 -->
+        <activity
+            android:name=".ui.activity.LoginActivity"
+            android:exported="false" />
+
+        <!-- 회원가입 액티비티 -->
+        <activity
+            android:name=".ui.activity.RegisterActivity"
+            android:exported="false" />
+
+        <!-- SOS 액티비티 -->
+        <activity
+            android:name=".ui.activity.SOSActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true" />
+
+        <!-- 낙상 감지 액티비티 -->
+        <activity
+            android:name=".ui.activity.FallDetectedActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true" />
+
+        <!-- 복약 관리 액티비티 -->
+        <activity
+            android:name=".ui.activity.MedicationActivity"
+            android:exported="false" />
+
+        <!-- 연결 요청 액티비티 -->
+        <activity
+            android:name=".ui.activity.ConnectionRequestActivity"
+            android:exported="false" />
+
+        <!-- 설정 액티비티 -->
+        <activity
+            android:name=".ui.activity.SettingsActivity"
+            android:exported="false" />
+
+        <!-- 안전구역 설정 액티비티 -->
+        <activity
+            android:name=".ui.activity.SafeZoneSetupActivity"
+            android:exported="false" />
+
+        <!-- 위치 추적 서비스 -->
+        <service
+            android:name=".service.LocationService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!-- 낙상 감지 서비스 -->
+        <service
+            android:name=".service.FallDetectionService"
+            android:exported="false"
+            android:foregroundServiceType="health" />
+
+        <!-- 무활동 감지 서비스 -->
+        <service
+            android:name=".service.InactivityService"
+            android:exported="false" />
+
+        <!-- 복약 알림 서비스 -->
+        <service
+            android:name=".service.MedicationService"
+            android:exported="false" />
+
+        <!-- 안전구역 모니터링 서비스 -->
+        <service
+            android:name=".service.SafeZoneMonitorService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!-- 날씨 알림 서비스 -->
+        <service
+            android:name=".service.WeatherNotificationService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <!-- SMS 수신 리시버 (스미싱 감지) -->
+        <receiver
+            android:name=".receiver.SmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- 부팅 완료 리시버 -->
+        <receiver
+            android:name=".receiver.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <!-- 알람 리시버 -->
+        <receiver
+            android:name=".receiver.AlarmReceiver"
+            android:exported="false" />
+
+        <!-- Firebase Messaging Service -->
+        <service
+            android:name=".service.FCMService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" />
+
+    </application>
+
+</manifest>

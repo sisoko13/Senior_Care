@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0">
+  <wpt lat="35.9467" lon="126.6833">
+    <name>Gunsan</name>
+  </wpt>
+  <trk>
+    <trkseg>
+      <trkpt lat="35.9467" lon="126.6833">
+        <time>2025-12-01T05:00:00Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

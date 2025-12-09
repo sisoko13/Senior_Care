@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.seniorcare.common" > <!-- Common module manifest - no application component needed -->
+    <uses-sdk android:minSdkVersion="26" />
+
+</manifest>

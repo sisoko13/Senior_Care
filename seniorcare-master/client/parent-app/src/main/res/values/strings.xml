@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">시니어케어</string>
+
+    <!-- 공통 -->
+    <string name="confirm">확인</string>
+    <string name="cancel">취소</string>
+    <string name="save">저장</string>
+    <string name="delete">삭제</string>
+    <string name="close">닫기</string>
+    <string name="loading">로딩 중...</string>
+    <string name="error_occurred">오류가 발생했습니다</string>
+    <string name="retry">다시 시도</string>
+    <string name="not_set">설정 안됨</string>
+    <string name="minutes_format">%d분</string>
+
+    <!-- 버튼 -->
+    <string name="btn_login">로그인</string>
+    <string name="btn_logout">로그아웃</string>
+    <string name="btn_register">회원가입</string>
+    <string name="btn_save">저장</string>
+    <string name="btn_cancel">취소</string>
+    <string name="btn_delete">삭제</string>
+    <string name="btn_back">뒤로가기</string>
+    <string name="btn_send_now">즉시 발송</string>
+    <string name="btn_im_okay">괜찮아요</string>
+    <string name="btn_need_help">도움이 필요해요</string>
+    <string name="btn_took_medication">복용했어요</string>
+
+    <!-- 로그인/회원가입 -->
+    <string name="login">로그인</string>
+    <string name="logout">로그아웃</string>
+    <string name="logout_confirm">로그아웃 하시겠습니까?</string>
+    <string name="register">회원가입</string>
+    <string name="login_subtitle">안전한 노후를 위한 스마트 케어</string>
+    <string name="title_register">회원가입</string>
+    <string name="hint_phone_number">전화번호</string>
+    <string name="hint_password">비밀번호</string>
+    <string name="hint_password_confirm">비밀번호 확인</string>
+    <string name="hint_name">이름</string>
+    <string name="hint_emergency_contact">비상연락처</string>
+    <string name="hint_emergency_contact_desc">위급 상황 시 연락받을 보호자 번호</string>
+    <string name="error_phone_required">전화번호를 입력해주세요</string>
+    <string name="error_password_required">비밀번호를 입력해주세요</string>
+    <string name="error_password_short">비밀번호는 6자 이상이어야 합니다</string>
+    <string name="error_password_mismatch">비밀번호가 일치하지 않습니다</string>
+    <string name="error_name_required">이름을 입력해주세요</string>
+    <string name="error_login_failed">로그인에 실패했습니다</string>
+    <string name="error_register_failed">회원가입에 실패했습니다</string>
+    <string name="error_network">네트워크 오류가 발생했습니다</string>
+    <string name="register_success">회원가입이 완료되었습니다</string>
+
+    <!-- 메인 화면 -->
+    <string name="sos_button">긴급 SOS</string>
+    <string name="sos_description">위급 상황 시 2초간 누르세요</string>
+    <string name="status_normal">정상</string>
+    <string name="status_alert">주의</string>
+
+    <!-- SOS -->
+    <string name="sos_activated">SOS가 발동되었습니다</string>
+    <string name="sos_countdown_message">%d초 후 보호자에게 알림이 전송됩니다</string>
+    <string name="sos_preparing">긴급 알림 준비 중...</string>
+    <string name="sos_sending">긴급 알림 전송 중...</string>
+    <string name="sos_sent_success">긴급 알림이 전송되었습니다</string>
+    <string name="sos_sent_failed">전송에 실패했습니다. 다시 시도해주세요</string>
+    <string name="sos_use_cancel_button">취소 버튼을 사용해주세요</string>
+    <string name="recording_in_progress">🔴 녹음 중...</string>
+    <string name="error_recording_failed">녹음을 시작할 수 없습니다</string>
+
+    <!-- 낙상 감지 -->
+    <string name="fall_detected">낙상이 감지되었습니다</string>
+    <string name="fall_detected_title">낙상 감지!</string>
+    <string name="fall_detected_message">괜찮으신가요? 응답이 없으면 보호자에게 알림이 전송됩니다.</string>
+    <string name="fall_detected_countdown">%d초 후 보호자에게 알림이 전송됩니다</string>
+    <string name="fall_alert_sending">보호자에게 알림 전송 중...</string>
+    <string name="fall_alert_sent">보호자에게 알림이 전송되었습니다</string>
+    <string name="fall_alert_failed">알림 전송에 실패했습니다</string>
+    <string name="fall_detection">낙상 감지</string>
+    <string name="fall_detection_desc">센서를 이용한 낙상 자동 감지</string>
+    <string name="fall_detection_on">낙상 감지 활성화됨</string>
+    <string name="fall_detection_channel">낙상 감지 서비스</string>
+
+    <!-- 복약 관리 -->
+    <string name="title_medication">복약 관리</string>
+    <string name="medication">복약 관리</string>
+    <string name="add_medication">약 추가</string>
+    <string name="delete_medication">약 삭제</string>
+    <string name="delete_medication_confirm">이 약을 삭제하시겠습니까?</string>
+    <string name="medication_added">약이 추가되었습니다</string>
+    <string name="medication_deleted">약이 삭제되었습니다</string>
+    <string name="no_medications">등록된 약이 없습니다\n+ 버튼을 눌러 추가하세요</string>
+    <string name="hint_medication_name">약 이름</string>
+    <string name="hint_dosage">용량 (예: 1정, 2캡슐)</string>
+    <string name="label_reminder_time">복용 시간</string>
+    <string name="error_medication_name_required">약 이름을 입력해주세요</string>
+    <string name="medication_reminder">복약 알림</string>
+    <string name="medication_channel">복약 알림</string>
+    <string name="medication_channel_desc">복약 시간 알림</string>
+
+    <!-- 위치 -->
+    <string name="location_sharing">위치 공유</string>
+    <string name="location_sharing_desc">보호자에게 실시간 위치 공유</string>
+    <string name="location_sharing_on">위치 공유 중</string>
+    <string name="location_sharing_off">위치 공유 꺼짐</string>
+    <string name="location_service_channel">위치 서비스</string>
+    <string name="location_service_desc">백그라운드에서 위치를 공유합니다</string>
+    <string name="safe_zone">안전구역</string>
+    <string name="add_safe_zone">안전구역 추가</string>
+
+    <!-- 설정 -->
+    <string name="title_settings">설정</string>
+    <string name="section_safety_features">안전 기능</string>
+    <string name="section_detail_settings">세부 설정</string>
+    <string name="section_account">계정</string>
+    <string name="settings">설정</string>
+    <string name="notification_settings">알림 설정</string>
+    <string name="emergency_contact">비상 연락처</string>
+    <string name="inactivity_detection">무활동 감지</string>
+    <string name="inactivity_detection_desc">장시간 움직임이 없으면 보호자에게 알림</string>
+    <string name="inactivity_time">무활동 감지 시간</string>
+    <string name="smishing_detection">스미싱 감지</string>
+    <string name="smishing_detection_desc">의심스러운 문자 메시지 자동 감지</string>
+    <string name="smishing_alert_title">⚠️ 스미싱 의심 문자</string>
+    <string name="smishing_channel">스미싱 감지</string>
+    <string name="smishing_channel_desc">스미싱 의심 문자 경고</string>
+
+    <!-- 날씨 -->
+    <string name="weather_alert">날씨 알림</string>
+    <string name="weather_alert_desc">미세먼지, 폭염 등 기상 정보 알림</string>
+    <string name="weather_alert_channel">날씨 알림</string>
+    <string name="weather_alert_desc_channel">미세먼지, 기상 알림</string>
+    <string name="dust_alert">미세먼지 알림</string>
+    <string name="dust_bad">미세먼지가 나쁨입니다. 외출을 자제하세요.</string>
+    <string name="cold_alert">한파 주의! 외출 시 따뜻하게 입으세요.</string>
+    <string name="heat_alert">폭염 주의! 충분한 수분 섭취가 필요합니다.</string>
+
+    <!-- 알림 채널 -->
+    <string name="channel_emergency_name">긴급 알림</string>
+    <string name="channel_emergency_desc">낙상, SOS 등 긴급 상황 알림</string>
+    <string name="channel_normal_name">일반 알림</string>
+    <string name="channel_normal_desc">체크인, 날씨 등 일반 알림</string>
+    <string name="channel_medication_name">복약 알림</string>
+    <string name="channel_medication_desc">복약 시간 알림</string>
+    <string name="channel_location_name">위치 서비스</string>
+    <string name="channel_location_desc">백그라운드 위치 추적</string>
+
+    <!-- 권한 -->
+    <string name="permission_required">앱 사용을 위해 권한이 필요합니다</string>
+    <string name="permission_location">위치 권한이 필요합니다</string>
+    <string name="permission_sms">SMS 권한이 필요합니다 (스미싱 감지)</string>
+    <string name="permission_audio">마이크 권한이 필요합니다 (긴급 녹음)</string>
+</resources>
